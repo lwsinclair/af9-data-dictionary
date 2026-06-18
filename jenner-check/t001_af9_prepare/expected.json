@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-06-18T18:19:00Z",
+  "_captured_run_id": "r_019edbf4ad657a50b252f3e6eee9b6f9",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote af9demo_in (8 rows, 9 columns).",
+    "NOTE: Wrote af9demo (8 rows, 10 columns).",
+    "NOTE: Exported 8 rows to af9-dataset-0.1.0.pre.csv.",
+    "NOTE: PROC PRINT completed: 8 observations printed, 10 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

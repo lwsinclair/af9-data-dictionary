@@ -1,0 +1,33 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA af9demo_in
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: Read 8 rows from DATALINES.
+NOTE: Wrote af9demo_in (8 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=af9demo_in
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 8 rows from af9demo_in.
+NOTE: Wrote af9demo_in (8 rows, 9 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA af9demo
+
+
+NOTE: Read 8 rows from af9demo_in.
+NOTE: Wrote af9demo (8 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC EXPORT data=af9demo outfile=af9-dataset-0.1.0.pre.csv
+
+NOTE: Exported 8 rows to af9-dataset-0.1.0.pre.csv.
+NOTE: PROC PRINT data=af9demo
+
+NOTE: PROC PRINT completed: 8 observations printed, 10 variables

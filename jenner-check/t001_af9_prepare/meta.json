@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_af9_prepare",
+  "source_file": "scripts/prepare-af9-for-nsrr.sas",
+  "source_blob_sha": "a93e012ac49ad808d48ba9ae719c1074759ba685",
+  "source_commit": "6517b3efac3c4e7487a488abb5792d2be078e913",
+  "tier": "real_data",
+  "notes": "AF9 NSRR demographics prep: PROC SORT + recode DATA step deriving nsrrid/visit/sexn/ethnicity/race3 from categorical source fields, then PROC EXPORT to release CSV. PROC IMPORT of the \\rfawin UNC source CSV replaced by an 8-row inline DATALINES sample carrying the same source columns; PROC EXPORT redirected to a relative path. Recode logic and EXPORT are the author's original."
+}
